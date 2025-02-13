@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/Eksamen/Eksamen.iml" filepath="$PROJECT_DIR$/PRO2-Project/Eksamen/Eksamen.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L01-CollectionFramework/L01-CollectionFramework.iml" filepath="$PROJECT_DIR$/PRO2-Project/L01-CollectionFramework/L01-CollectionFramework.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L02-Lambda/L02-Lambda.iml" filepath="$PROJECT_DIR$/PRO2-Project/L02-Lambda/L02-Lambda.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L04-Test/L04-Test.iml" filepath="$PROJECT_DIR$/PRO2-Project/L04-Test/L04-Test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L07-TimeComplexity/L07-TimeComplexity.iml" filepath="$PROJECT_DIR$/PRO2-Project/L07-TimeComplexity/L07-TimeComplexity.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L08-Recursion/L08-Recursion.iml" filepath="$PROJECT_DIR$/PRO2-Project/L08-Recursion/L08-Recursion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L09-Recursion/L09-Recursion.iml" filepath="$PROJECT_DIR$/PRO2-Project/L09-Recursion/L09-Recursion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L10-DivideSolveCombine/L10-DivideSolveCombine.iml" filepath="$PROJECT_DIR$/PRO2-Project/L10-DivideSolveCombine/L10-DivideSolveCombine.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L11-Generics/L11-Generics.iml" filepath="$PROJECT_DIR$/PRO2-Project/L11-Generics/L11-Generics.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L12-StrategySingleton/L12-StrategySingleton.iml" filepath="$PROJECT_DIR$/PRO2-Project/L12-StrategySingleton/L12-StrategySingleton.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L13-ObserverAdapter/L13-ObserverAdapter.iml" filepath="$PROJECT_DIR$/PRO2-Project/L13-ObserverAdapter/L13-ObserverAdapter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L14-IteratorComposite/L14-IteratorComposite.iml" filepath="$PROJECT_DIR$/PRO2-Project/L14-IteratorComposite/L14-IteratorComposite.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L15-ArchitectureSerializable/L15-ArchitectureSerializable.iml" filepath="$PROJECT_DIR$/PRO2-Project/L15-ArchitectureSerializable/L15-ArchitectureSerializable.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L22-LinkedLists/L22-LinkedLists.iml" filepath="$PROJECT_DIR$/PRO2-Project/L22-LinkedLists/L22-LinkedLists.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L23-Stack/L23-Stack.iml" filepath="$PROJECT_DIR$/PRO2-Project/L23-Stack/L23-Stack.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L24-QueueDeque/L24-QueueDeque.iml" filepath="$PROJECT_DIR$/PRO2-Project/L24-QueueDeque/L24-QueueDeque.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L25-Hashing/L25-Hashing.iml" filepath="$PROJECT_DIR$/PRO2-Project/L25-Hashing/L25-Hashing.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L26-Map/L26-Map.iml" filepath="$PROJECT_DIR$/PRO2-Project/L26-Map/L26-Map.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L27-BinaryTrees/L27-BinaryTrees.iml" filepath="$PROJECT_DIR$/PRO2-Project/L27-BinaryTrees/L27-BinaryTrees.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L27-Trees/L27-Trees.iml" filepath="$PROJECT_DIR$/PRO2-Project/L27-Trees/L27-Trees.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L28-BinarySearchTrees/L28-BinarySearchTrees.iml" filepath="$PROJECT_DIR$/PRO2-Project/L28-BinarySearchTrees/L28-BinarySearchTrees.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/L30-Proveeksamen/L30-Proveeksamen.iml" filepath="$PROJECT_DIR$/PRO2-Project/L30-Proveeksamen/L30-Proveeksamen.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project/PRO2.iml" filepath="$PROJECT_DIR$/PRO2-Project/PRO2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PRO2-Project.iml" filepath="$PROJECT_DIR$/PRO2-Project.iml" />
+    </modules>
+  </component>
+</project>

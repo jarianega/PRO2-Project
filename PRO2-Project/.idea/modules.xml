@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/L01-CollectionFramework/L01-CollectionFramework.iml" filepath="$PROJECT_DIR$/L01-CollectionFramework/L01-CollectionFramework.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L02-Lambda/L02-Lambda.iml" filepath="$PROJECT_DIR$/L02-Lambda/L02-Lambda.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L04-Test/L04-Test.iml" filepath="$PROJECT_DIR$/L04-Test/L04-Test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L07-TimeComplexity/L07-TimeComplexity.iml" filepath="$PROJECT_DIR$/L07-TimeComplexity/L07-TimeComplexity.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L08-Recursion/L08-Recursion.iml" filepath="$PROJECT_DIR$/L08-Recursion/L08-Recursion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L09-Recursion/L09-Recursion.iml" filepath="$PROJECT_DIR$/L09-Recursion/L09-Recursion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L10-DivideSolveCombine/L10-DivideSolveCombine.iml" filepath="$PROJECT_DIR$/L10-DivideSolveCombine/L10-DivideSolveCombine.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L11-Generics/L11-Generics.iml" filepath="$PROJECT_DIR$/L11-Generics/L11-Generics.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L12-StrategySingleton/L12-StrategySingleton.iml" filepath="$PROJECT_DIR$/L12-StrategySingleton/L12-StrategySingleton.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L13-ObserverAdapter/L13-ObserverAdapter.iml" filepath="$PROJECT_DIR$/L13-ObserverAdapter/L13-ObserverAdapter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L15-ArchitectureSerializable/L15-ArchitectureSerializable.iml" filepath="$PROJECT_DIR$/L15-ArchitectureSerializable/L15-ArchitectureSerializable.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L22-LinkedLists/L22-LinkedLists.iml" filepath="$PROJECT_DIR$/L22-LinkedLists/L22-LinkedLists.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L23-Stack/L23-Stack.iml" filepath="$PROJECT_DIR$/L23-Stack/L23-Stack.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L24-QueueDeque/L24-QueueDeque.iml" filepath="$PROJECT_DIR$/L24-QueueDeque/L24-QueueDeque.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L25-Hashing/L25-Hashing.iml" filepath="$PROJECT_DIR$/L25-Hashing/L25-Hashing.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L26-Map/L26-Map.iml" filepath="$PROJECT_DIR$/L26-Map/L26-Map.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L27-BinaryTrees/L27-BinaryTrees.iml" filepath="$PROJECT_DIR$/L27-BinaryTrees/L27-BinaryTrees.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L28-BinarySearchTrees/L28-BinarySearchTrees.iml" filepath="$PROJECT_DIR$/L28-BinarySearchTrees/L28-BinarySearchTrees.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/PRO2-Project.iml" filepath="$PROJECT_DIR$/.idea/PRO2-Project.iml" />
+    </modules>
+  </component>
+</project>
